@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My AI</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header>
+  <span>🤖 My AI</span>
+  <select id="mode">
+    <option value="friendly">Friendly</option>
+    <option value="teacher">Teacher</option>
+    <option value="professional">Professional</option>
+  </select>
+  <button onclick="toggleTheme()">🌙</button>
+</header>
+
+<div id="chat"></div>
+
+<div class="controls">
+  <input id="input" placeholder="Sorag ýaz ýa-da aýt..." />
+  <button onclick="send()">➤</button>
+  <button onclick="voice()">🎤</button>
+  <button onclick="toggleLive()">🟢 Live Subtitle + Terjime</button>
+</div>
+
+<div id="subtitle"></div>
+<div id="subtitleTr"></div>
+
+<div class="audio">
+  <input type="file" id="audioFile" accept="audio/*">
+  <button onclick="transcribe()">🎧 Audio → Terjime</button>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

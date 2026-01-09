@@ -1,0 +1,16 @@
+body{margin:0;height:100vh;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);display:flex;justify-content:center;align-items:center;font-family:Arial,sans-serif;}
+.app{width:100%;max-width:420px;height:100vh;background:#111;display:flex;flex-direction:column;}
+header{display:flex;gap:8px;align-items:center;padding:10px;background:#00ffd5;color:#000;font-weight:bold;}
+#chat{flex:1;padding:10px;overflow-y:auto;}
+.msg{max-width:80%;padding:8px;margin:6px 0;border-radius:8px;word-wrap:break-word;}
+.user{background:#00ffd5;color:#000;align-self:flex-end;}
+.ai{background:#333;color:#fff;align-self:flex-start;}
+.controls{display:flex;}
+.controls input{flex:1;padding:10px;border:none;outline:none;}
+.controls button{padding:10px;border:none;background:#00ffd5;}
+.audio{display:flex;}
+.audio input{flex:1;}
+.audio button{padding:10px;border:none;background:#00ffd5;}
+#subtitle,#subtitleTr{padding:8px;font-size:14px;}
+#subtitle{color:#0f0;}
+#subtitleTr{color:#0ff;}
