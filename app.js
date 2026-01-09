@@ -1,6 +1,6 @@
 const chat = document.getElementById("chat");
 const input = document.getElementById("input");
-const API_KEY = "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"; // ← ÖZ KEYIŇI GOÝ
+const API_KEY = ""; // ← ÖZ KEYIŇI GOÝ
 let dark = true;
 
 // MEMORY
